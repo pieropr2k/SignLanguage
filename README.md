@@ -1,4 +1,8 @@
-# sign_language
+# Lenguaje de Señas con VR
+
+## Prototipo:
+
+![](caps/prototipo.JPG)
 
 A new Flutter project.
 
